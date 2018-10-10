@@ -1,0 +1,2 @@
+## Wstęp
+Znajdziesz tutaj dokumentację projektu tworzonego w ramach projektu studenckiego. Naszym celem na laboratorium jest zaimplementowanie aplikacji internetowej schroniska on-line dla kotów oraz nauczenie osoby nie posiadającej komputerowego doświadczenia korzystania z niej. 
